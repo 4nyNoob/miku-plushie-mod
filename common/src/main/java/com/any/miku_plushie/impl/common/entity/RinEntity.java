@@ -6,7 +6,7 @@ import net.minecraft.world.level.Level;
 
 public class RinEntity extends AbstractPlushEntity {
 
-  public RinEntity(EntityType<? extends TamableAnimal> entityType, Level world) {
+  public RinEntity(EntityType<? extends AbstractPlushEntity> entityType, Level world) {
     super(entityType, world);
   }
 

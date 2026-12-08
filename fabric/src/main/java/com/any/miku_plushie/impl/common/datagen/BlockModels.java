@@ -18,10 +18,11 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.CropBlock;
 import net.minecraft.world.level.block.state.properties.Property;
+import net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvider;
 
 import static net.minecraft.client.data.models.BlockModelGenerators.plainVariant;
 
-public record BlockModels(Consumer<BlockStateGenerator> blockStateCollector, BiConsumer<Identifier, Supplier<JsonElement>> modelCollector) {
+public record BlockModels(Consumer<BlockStateProvider> blockStateCollector, BiConsumer<Identifier, Supplier<JsonElement>> modelCollector) {
 
   //PARENT MODELS
   public static final ModelTemplate LEEK_MODEL = block("leek", TextureSlot.CROSS);
@@ -73,14 +74,14 @@ public record BlockModels(Consumer<BlockStateGenerator> blockStateCollector, BiC
     }
   }
 
-  //CROP BLOCKSTATE GEN
-  public static void registerWildCrop(BlockModelGenerators blockstateModelGenerator, Block block, Block tamedBlock) {
-    int maxAge = CropBlock.MAX_AGE;
-    TextureMapping textureMap = TextureMapping.cross(
-        Identifier.fromNamespaceAndPath(Constants.MOD_ID, "block/" + ModUtil.getBlockIdFromBlock(tamedBlock) + "_stage" + maxAge)
-    );
-    Identifier model = CROSS_CUTOUT.create(block, textureMap, blockstateModelGenerator.modelOutput);
-    blockstateModelGenerator.blockStateOutput.accept(BlockModelGenerators.createSimpleBlock(block, model));
-  }
+//  //CROP BLOCKSTATE GEN
+//  public static void registerWildCrop(BlockModelGenerators blockstateModelGenerator, Block block, Block tamedBlock) {
+//    int maxAge = CropBlock.MAX_AGE;
+//    TextureMapping textureMap = TextureMapping.cross(
+//        Identifier.fromNamespaceAndPath(Constants.MOD_ID, "block/" + ModUtil.getBlockIdFromBlock(tamedBlock) + "_stage" + maxAge)
+//    );
+//    Identifier model = CROSS_CUTOUT.create(block, textureMap, blockstateModelGenerator.modelOutput);
+//    blockstateModelGenerator.blockStateOutput.accept(BlockModelGenerators.createSimpleBlock(block, model));
+//  }
 
 }

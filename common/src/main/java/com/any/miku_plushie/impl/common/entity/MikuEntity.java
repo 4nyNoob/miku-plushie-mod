@@ -27,7 +27,7 @@ public class MikuEntity extends AbstractPlushEntity {
   public boolean eatingLeek;
   private int eatLeekTimer;
 
-  public MikuEntity(EntityType<? extends TamableAnimal> entityType, Level world) {
+  public MikuEntity(EntityType<? extends AbstractPlushEntity> entityType, Level world) {
     super(entityType, world);
   }
 

@@ -6,7 +6,7 @@ import net.minecraft.world.level.Level;
 
 public class LukaEntity extends AbstractPlushEntity {
 
-  public LukaEntity(EntityType<? extends TamableAnimal> entityType, Level world) {
+  public LukaEntity(EntityType<? extends AbstractPlushEntity> entityType, Level world) {
     super(entityType, world);
   }
 

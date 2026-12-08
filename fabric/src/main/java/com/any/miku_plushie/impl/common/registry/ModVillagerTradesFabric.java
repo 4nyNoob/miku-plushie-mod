@@ -3,19 +3,19 @@ package com.any.miku_plushie.impl.common.registry;
 import com.any.miku_plushie.Constants;
 import com.any.miku_plushie.MikuPlushieFabric;
 import com.any.miku_plushie.impl.common.registry.ModItems;
-import net.fabricmc.fabric.api.object.builder.v1.trade.TradeOfferHelper;
-import net.minecraft.world.entity.npc.VillagerProfession;
+import net.minecraft.world.entity.npc.villager.VillagerProfession;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.trading.ItemCost;
 import net.minecraft.world.item.trading.MerchantOffer;
+import net.minecraft.world.item.trading.TradeSet;
 
 public class ModVillagerTradesFabric {
 
   public static void initialize() {
 
     MikuPlushieFabric.LOGGER.info("Registering " + Constants.MOD_ID + " Villager Trades");
-
+    
     TradeOfferHelper.registerVillagerOffers(VillagerProfession.FARMER, 1, factories -> {
       //BUY LEEK SEEDS
       factories.add((entity, random) -> new MerchantOffer(

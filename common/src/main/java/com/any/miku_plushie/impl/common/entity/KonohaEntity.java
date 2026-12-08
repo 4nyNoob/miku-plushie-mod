@@ -8,7 +8,7 @@ import org.jetbrains.annotations.Nullable;
 
 public class KonohaEntity extends AbstractPlushEntity {
 
-  public KonohaEntity(EntityType<? extends TamableAnimal> entityType, Level world) {
+  public KonohaEntity(EntityType<? extends AbstractPlushEntity> entityType, Level world) {
     super(entityType, world);
   }
 

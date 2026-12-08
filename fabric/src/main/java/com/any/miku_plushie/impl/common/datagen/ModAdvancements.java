@@ -5,19 +5,19 @@ import com.any.miku_plushie.MikuPlushie;
 import com.any.miku_plushie.impl.common.registry.ModBlocks;
 import com.any.miku_plushie.impl.common.registry.ModItems;
 import com.any.miku_plushie.impl.common.util.ModUtil;
-import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
+import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricAdvancementProvider;
 import net.minecraft.ChatFormatting;
 import net.minecraft.advancements.Advancement;
 import net.minecraft.advancements.AdvancementHolder;
 import net.minecraft.advancements.AdvancementType;
-import net.minecraft.advancements.critereon.InventoryChangeTrigger;
+import net.minecraft.advancements.criterion.InventoryChangeTrigger;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.Registry;
 import net.minecraft.core.RegistryAccess;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 
@@ -27,7 +27,7 @@ import java.util.concurrent.CompletableFuture;
 import java.util.function.Consumer;
 
 public class ModAdvancements extends FabricAdvancementProvider {
-  protected ModAdvancements(FabricDataOutput output, CompletableFuture<HolderLookup.Provider> registryLookup) {
+  protected ModAdvancements(FabricPackOutput output, CompletableFuture<HolderLookup.Provider> registryLookup) {
     super(output, registryLookup);
   }
 
@@ -39,7 +39,7 @@ public class ModAdvancements extends FabricAdvancementProvider {
         ModBlocks.MIKU_PLUSH,
         Component.translatable("advancements.miku_plushie.craft_miku.title"),
         Component.translatable("advancements.miku_plushie.craft_miku.description"),
-        ResourceLocation.withDefaultNamespace("textures/gui/advancements/backgrounds/adventure.png"),
+        Identifier.withDefaultNamespace("textures/gui/advancements/backgrounds/adventure.png"),
         AdvancementType.TASK, true, false, true)
       .addCriterion("craft_miku", InventoryChangeTrigger.TriggerInstance.hasItems(ModBlocks.MIKU_PLUSH))
       .save(consumer, Constants.MOD_ID + "/craft_miku");

@@ -8,7 +8,7 @@ import com.geckolib.animation.RawAnimation;
 
 public class NeruEntity extends AbstractPlushEntity {
 
-  public NeruEntity(EntityType<? extends TamableAnimal> entityType, Level world) {
+  public NeruEntity(EntityType<? extends AbstractPlushEntity> entityType, Level world) {
     super(entityType, world);
   }
 

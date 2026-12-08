@@ -6,7 +6,7 @@ import net.minecraft.world.level.Level;
 
 public class LenEntity extends AbstractPlushEntity {
 
-  public LenEntity(EntityType<? extends TamableAnimal> entityType, Level world) {
+  public LenEntity(EntityType<? extends AbstractPlushEntity> entityType, Level world) {
     super(entityType, world);
   }
 

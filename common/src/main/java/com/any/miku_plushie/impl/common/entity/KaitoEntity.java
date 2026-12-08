@@ -6,7 +6,7 @@ import net.minecraft.world.level.Level;
 
 public class KaitoEntity extends AbstractPlushEntity {
 
-  public KaitoEntity(EntityType<? extends TamableAnimal> entityType, Level world) {
+  public KaitoEntity(EntityType<? extends AbstractPlushEntity> entityType, Level world) {
     super(entityType, world);
   }
 
