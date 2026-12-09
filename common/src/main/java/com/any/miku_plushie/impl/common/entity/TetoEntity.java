@@ -8,7 +8,7 @@ import com.geckolib.animation.RawAnimation;
 
 public class TetoEntity extends AbstractPlushEntity {
 
-  public TetoEntity(EntityType<? extends TamableAnimal> entityType, Level world) {
+  public TetoEntity(EntityType<? extends AbstractPlushEntity> entityType, Level world) {
     super(entityType, world);
   }
 

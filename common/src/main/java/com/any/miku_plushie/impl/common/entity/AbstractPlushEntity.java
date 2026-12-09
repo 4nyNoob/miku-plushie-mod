@@ -97,7 +97,7 @@ public class AbstractPlushEntity extends TamableAnimal implements GeoEntity {
   boolean songPlaying;
   @Nullable BlockPos songSource;
 
-  protected AbstractPlushEntity(EntityType<? extends AbstractPlushEntity> entityType, Level world) {
+  protected AbstractPlushEntity(EntityType<? extends TamableAnimal> entityType, Level world) {
     super(entityType, world);
   }
 

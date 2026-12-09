@@ -18,7 +18,6 @@ public class MikuPlushie {
   }
 
   public static Identifier id(String path) {
-
     return Identifier.fromNamespaceAndPath(Constants.MOD_ID, path);
   }
 }
