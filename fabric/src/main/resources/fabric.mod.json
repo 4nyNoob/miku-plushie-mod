@@ -35,7 +35,7 @@
     "fabric-api": "*",
     "minecraft": "${minecraft_version}",
     "java": ">=${java_version}",
-    "geckolib": ">=26.1.2-5.5.2"
+    "geckolib": ">=5.5.2"
   },
   "provides": [
     "miku-plushies"
