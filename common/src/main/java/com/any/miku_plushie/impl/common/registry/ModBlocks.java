@@ -10,7 +10,9 @@ import java.util.List;
 import java.util.Objects;
 import java.util.function.BiConsumer;
 
+import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.SoundType;
@@ -230,8 +232,11 @@ public class ModBlocks {
     KAITO_PLUSH_V3 = registerPlush(consumer, "kaito_plush_v3", null);
     KAITO_PLUSH_V4 = registerPlush(consumer, "kaito_plush_v4", null);
 
-    LEEK_CROP = register(new LeekCropBlock(BlockBehaviour.Properties.of().noOcclusion().noCollision().randomTicks().instabreak().sound(SoundType.CROP)), "leek_crop", false, consumer);
-    WILD_LEEK_CROP = register(new WildLeekCropBlock(BlockBehaviour.Properties.of().noOcclusion().noCollision().randomTicks().instabreak().sound(SoundType.CROP)), "wild_leek_crop", false, consumer);
+    LEEK_CROP = register(
+      new LeekCropBlock(BlockBehaviour.Properties.of().noOcclusion().noCollision().randomTicks().instabreak().sound(SoundType.CROP)
+        .setId(createKey("leek_crop"))), "leek_crop", false, consumer);
+    WILD_LEEK_CROP = register(new WildLeekCropBlock(BlockBehaviour.Properties.of().noOcclusion().noCollision().randomTicks().instabreak().sound(SoundType.CROP)
+      .setId(createKey("wild_leek_crop"))), "wild_leek_crop", false, consumer);
   }
 
   //REGISTER PLUSHIES
@@ -242,7 +247,7 @@ public class ModBlocks {
     SoundType blockSoundGroup = null;
     blockSoundGroup = Objects.requireNonNullElse(blockSound, SoundType.WOOL);
     //REGISTER BLOCK NORMALLY
-    return register(new MikuPlushieBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.FLOWER_POT).sound(blockSoundGroup).noOcclusion()), name, false, consumer);
+    return register(new MikuPlushieBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.FLOWER_POT).sound(blockSoundGroup).noOcclusion().setId(createKey(name))), name, false, consumer);
   }
 
   //REGISTER REGULAR BLOCKS
@@ -266,5 +271,9 @@ public class ModBlocks {
     consumer.accept(block, id);
 
     return block;
+  }
+  
+  public static ResourceKey<Block> createKey(String path) {
+    return ResourceKey.create(Registries.BLOCK, MikuPlushie.id(path));
   }
 }

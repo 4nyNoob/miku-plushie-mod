@@ -7,7 +7,10 @@ import com.any.miku_plushie.impl.common.util.ModUtil;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.function.BiConsumer;
+
+import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceKey;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.*;
@@ -45,12 +48,12 @@ public class ModItems {
 
     Constants.LOG.info("Registering " + Constants.MOD_ID + " Items");
 
-    CANUDINHO = register(new Item(new Item.Properties().rarity(Rarity.RARE)), "canudinho", consumer);
-    BAGUETTE = register(new Item(new Item.Properties().food(ModFoods.BAGUETTE)), "baguette", consumer);
-    LEEK_SEEDS = register(new BlockItem(ModBlocks.LEEK_CROP, new Item.Properties()), "leek_seeds", consumer);
-    LEEK = register(new Item(new Item.Properties().food(ModFoods.LEEK)), "leek", consumer);
-    AKITA_NERU_PHONE = register(new Item(new Item.Properties()), "akita_neru_phone", consumer);
-    VOCALOID_HEART = register(new Item(new Item.Properties()), "vocaloid_heart", consumer);
+    CANUDINHO = register(new Item(new Item.Properties().rarity(Rarity.RARE).setId(createKey("canudinho"))), "canudinho", consumer);
+    BAGUETTE = register(new Item(new Item.Properties().food(ModFoods.BAGUETTE).setId(createKey("baguette"))), "baguette", consumer);
+    LEEK_SEEDS = register(new BlockItem(ModBlocks.LEEK_CROP, new Item.Properties().setId(createKey("leek_seeds"))), "leek_seeds", consumer);
+    LEEK = register(new Item(new Item.Properties().food(ModFoods.LEEK).setId(createKey("leek"))), "leek", consumer);
+    AKITA_NERU_PHONE = register(new Item(new Item.Properties().setId(createKey("akita_neru_phone"))), "akita_neru_phone", consumer);
+    VOCALOID_HEART = register(new Item(new Item.Properties().setId(createKey("vocaloid_heart"))), "vocaloid_heart", consumer);
 
     PLUSH_TOOL_MATERIAL = new ToolMaterial(
       BlockTags.INCORRECT_FOR_WOODEN_TOOL,
@@ -95,7 +98,7 @@ public class ModItems {
         plushBlock = registeredPlushBlock;
       }
     }
-    return register(new MikuPlushieBlockItem(plushBlock, new Item.Properties()), name, consumer);
+    return register(new MikuPlushieBlockItem(plushBlock, new Item.Properties().setId(createKey(name))), name, consumer);
   }
 
   //REGISTER PICKAXES HELPER
@@ -104,8 +107,9 @@ public class ModItems {
     return register(
 //        new PickaxeItem(PlushToolMaterial.PLUSH_TOOL_MATERIAL, new Item.Properties().attributes(PickaxeItem.createAttributes(
 //                PlushToolMaterial.PLUSH_TOOL_MATERIAL, 1f, -2.8F)))
-      new Item(new Item.Properties().pickaxe(PLUSH_TOOL_MATERIAL, 1f, -2.8f))
-      , name,
+      new Item(new Item.Properties().pickaxe(PLUSH_TOOL_MATERIAL, 1f, -2.8f)
+        .setId(createKey(name))),
+        name,
         consumer);
   }
 
@@ -127,5 +131,9 @@ public class ModItems {
     }
 
     return item;
+  }
+  
+  public static ResourceKey<Item> createKey(String path) {
+    return ResourceKey.create(Registries.ITEM, MikuPlushie.id(path));
   }
 }
