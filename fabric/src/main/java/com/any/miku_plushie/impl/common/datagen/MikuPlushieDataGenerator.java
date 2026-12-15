@@ -12,13 +12,13 @@ public class MikuPlushieDataGenerator implements DataGeneratorEntrypoint {
   @Override
   public void onInitializeDataGenerator(FabricDataGenerator fabricDataGenerator) {
     FabricDataGenerator.Pack pack = fabricDataGenerator.createPack();
-    pack.addProvider(ModModelProvider::new);
-    pack.addProvider(ModLootTableProvider::new);
-    pack.addProvider(ModRecipeProvider::new);
-    pack.addProvider(ModItemTagProvider::new);
-    pack.addProvider(ModEntityTagProvider::new);
+//    pack.addProvider(ModModelProvider::new);
+//    pack.addProvider(ModLootTableProvider::new);
+//    pack.addProvider(ModRecipeProvider::new);
+//    pack.addProvider(ModItemTagProvider::new);
+//    pack.addProvider(ModEntityTagProvider::new);
     pack.addProvider(ModWorldGenerator::new);
-    pack.addProvider(ModAdvancements::new);
+//    pack.addProvider(ModAdvancements::new);
   }
 
   @Override

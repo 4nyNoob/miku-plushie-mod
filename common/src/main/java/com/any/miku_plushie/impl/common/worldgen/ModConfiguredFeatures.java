@@ -4,13 +4,16 @@ import com.any.miku_plushie.Constants;
 import com.any.miku_plushie.impl.common.registry.ModBlocks;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.worldgen.BootstrapContext;
+import net.minecraft.data.worldgen.features.FeatureUtils;
 import net.minecraft.data.worldgen.placement.PlacementUtils;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.Identifier;
+import net.minecraft.tags.BlockTags;
 import net.minecraft.world.level.levelgen.feature.ConfiguredFeature;
 import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.feature.configurations.FeatureConfiguration;
 import net.minecraft.world.level.levelgen.feature.configurations.SimpleBlockConfiguration;
+import net.minecraft.world.level.levelgen.feature.configurations.VegetationPatchConfiguration;
 import net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvider;
 
 public class ModConfiguredFeatures {
@@ -19,18 +22,12 @@ public class ModConfiguredFeatures {
   public static final ResourceKey<ConfiguredFeature<?, ?>> LEEK_KEY = registerKey("leek");
 
   public static void bootstrap(BootstrapContext<ConfiguredFeature<?, ?>> context) {
-    //TODO RESTORE WORLDGEN FEATURES
-//    register(context,
-//        LEEK_KEY,
-//        Feature.RANDOM_PATCH,
-//        new RandomPatchConfiguration(
-//            8, 2, 1,
-//            PlacementUtils.onlyWhenEmpty(
-//                Feature.SIMPLE_BLOCK,
-//                new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.WILD_LEEK_CROP))
-//            )
-//        )
-//    );
+    register(context, LEEK_KEY,
+      Feature.SIMPLE_BLOCK,
+        new SimpleBlockConfiguration(
+          BlockStateProvider.simple(ModBlocks.WILD_LEEK_CROP)
+        )
+    );
   }
 
   public static ResourceKey<ConfiguredFeature<?, ?>> registerKey(String name) {

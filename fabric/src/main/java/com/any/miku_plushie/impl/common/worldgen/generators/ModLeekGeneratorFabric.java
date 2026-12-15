@@ -11,12 +11,14 @@ public class ModLeekGeneratorFabric {
   /// NeoForge does this in JSON, so this is specific to Fabric. (no "exact" parity)
   public static void generateLeek() {
 
-    BiomeModifications.addFeature(BiomeSelectors.includeByKey(
+    BiomeModifications.addFeature(
+      BiomeSelectors.includeByKey(
             Biomes.TAIGA,
             Biomes.OLD_GROWTH_SPRUCE_TAIGA,
             Biomes.OLD_GROWTH_PINE_TAIGA
         ),
-        GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacedFeatures.LEEK_PLACED_KEY
+      GenerationStep.Decoration.VEGETAL_DECORATION,
+      ModPlacedFeatures.LEEK_PLACED_KEY
     );
   }
 }
