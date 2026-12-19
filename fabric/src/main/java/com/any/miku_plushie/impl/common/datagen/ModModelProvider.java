@@ -26,8 +26,8 @@ public class ModModelProvider extends FabricModelProvider {
       blockStateModelGenerator.createNonTemplateHorizontalBlock(plushBlock);
     }
 
-//    BlockModels.registerCrop(blockStateModelGenerator, ModBlocks.LEEK_CROP, CropBlock.AGE, 0, 1, 2, 3, 4, 5, 6, 7);
-//    BlockModels.registerWildCrop(blockStateModelGenerator, ModBlocks.WILD_LEEK_CROP, ModBlocks.LEEK_CROP);
+    ModBlockModels.registerLeekCrop(blockStateModelGenerator, ModBlocks.LEEK_CROP, CropBlock.AGE, 0, 1, 2, 3, 4, 5, 6, 7);
+    ModBlockModels.registerWildCrop(blockStateModelGenerator, ModBlocks.WILD_LEEK_CROP, ModBlocks.LEEK_CROP);
   }
 
   @Override
