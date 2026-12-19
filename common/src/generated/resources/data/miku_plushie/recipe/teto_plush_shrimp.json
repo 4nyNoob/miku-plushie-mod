@@ -2,18 +2,11 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "miku_plushie:teto_plush"
-    },
-    {
-      "item": "minecraft:kelp"
-    },
-    {
-      "item": "minecraft:kelp"
-    }
+    "miku_plushie:teto_plush",
+    "minecraft:kelp",
+    "minecraft:kelp"
   ],
   "result": {
-    "count": 1,
     "id": "miku_plushie:teto_plush_shrimp"
   }
 }

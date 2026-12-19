@@ -2,18 +2,11 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "miku_plushie:teto_plush"
-    },
-    {
-      "item": "minecraft:pink_dye"
-    },
-    {
-      "item": "minecraft:glowstone_dust"
-    }
+    "miku_plushie:teto_plush",
+    "minecraft:pink_dye",
+    "minecraft:glowstone_dust"
   ],
   "result": {
-    "count": 1,
     "id": "miku_plushie:teto_plush_spoken_for"
   }
 }

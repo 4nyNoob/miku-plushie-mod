@@ -2,15 +2,10 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "miku_plushie:miku_plush"
-    },
-    {
-      "item": "minecraft:ender_eye"
-    }
+    "miku_plushie:miku_plush",
+    "minecraft:ender_eye"
   ],
   "result": {
-    "count": 1,
     "id": "miku_plushie:miku_plush_infinity"
   }
 }

@@ -2,18 +2,11 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "miku_plushie:teto_plush"
-    },
-    {
-      "item": "minecraft:wheat_seeds"
-    },
-    {
-      "item": "minecraft:egg"
-    }
+    "miku_plushie:teto_plush",
+    "minecraft:wheat_seeds",
+    "minecraft:egg"
   ],
   "result": {
-    "count": 1,
     "id": "miku_plushie:teto_plush_birdbrain"
   }
 }

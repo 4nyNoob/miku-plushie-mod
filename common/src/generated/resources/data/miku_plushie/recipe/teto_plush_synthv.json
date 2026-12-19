@@ -2,15 +2,10 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "miku_plushie:teto_plush"
-    },
-    {
-      "item": "minecraft:iron_ingot"
-    }
+    "miku_plushie:teto_plush",
+    "minecraft:iron_ingot"
   ],
   "result": {
-    "count": 1,
     "id": "miku_plushie:teto_plush_synthv"
   }
 }

@@ -2,18 +2,11 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "miku_plushie:teto_plush"
-    },
-    {
-      "item": "minecraft:black_wool"
-    },
-    {
-      "item": "minecraft:redstone"
-    }
+    "miku_plushie:teto_plush",
+    "minecraft:black_wool",
+    "minecraft:redstone"
   ],
   "result": {
-    "count": 1,
     "id": "miku_plushie:teto_plush_shadow"
   }
 }

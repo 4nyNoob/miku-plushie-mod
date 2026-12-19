@@ -1,6 +1,8 @@
 package com.any.miku_plushie;
 
+import com.any.miku_plushie.impl.common.datagen.ModLootTableProvider;
 import com.any.miku_plushie.impl.common.datagen.ModModelProvider;
+import com.any.miku_plushie.impl.common.datagen.ModRecipeProvider;
 import com.any.miku_plushie.impl.common.datagen.ModWorldGenerator;
 import com.any.miku_plushie.impl.common.worldgen.ModConfiguredFeatures;
 import com.any.miku_plushie.impl.common.worldgen.ModPlacedFeatures;
@@ -15,8 +17,8 @@ public class MikuPlushieDataGenerator implements DataGeneratorEntrypoint {
   public void onInitializeDataGenerator(FabricDataGenerator fabricDataGenerator) {
     FabricDataGenerator.Pack pack = fabricDataGenerator.createPack();
     pack.addProvider(ModModelProvider::new);
-//    pack.addProvider(ModLootTableProvider::new);
-//    pack.addProvider(ModRecipeProvider::new);
+    pack.addProvider(ModLootTableProvider::new);
+    pack.addProvider(ModRecipeProvider::new);
 //    pack.addProvider(ModItemTagProvider::new);
 //    pack.addProvider(ModEntityTagProvider::new);
     pack.addProvider(ModWorldGenerator::new);

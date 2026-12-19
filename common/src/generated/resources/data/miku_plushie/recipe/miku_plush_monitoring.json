@@ -2,18 +2,11 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "miku_plushie:miku_plush"
-    },
-    {
-      "item": "minecraft:brown_wool"
-    },
-    {
-      "item": "minecraft:spyglass"
-    }
+    "miku_plushie:miku_plush",
+    "minecraft:brown_wool",
+    "minecraft:spyglass"
   ],
   "result": {
-    "count": 1,
     "id": "miku_plushie:miku_plush_monitoring"
   }
 }

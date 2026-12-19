@@ -2,25 +2,16 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "B": {
-      "item": "miku_plushie:baguette"
-    },
-    "L": {
-      "item": "miku_plushie:leek"
-    },
-    "N": {
-      "item": "minecraft:note_block"
-    },
-    "P": {
-      "item": "miku_plushie:akita_neru_phone"
-    }
+    "B": "miku_plushie:baguette",
+    "L": "miku_plushie:leek",
+    "N": "minecraft:note_block",
+    "P": "miku_plushie:akita_neru_phone"
   },
   "pattern": [
     "LN",
     "BP"
   ],
   "result": {
-    "count": 1,
     "id": "miku_plushie:vocaloid_heart"
   }
 }

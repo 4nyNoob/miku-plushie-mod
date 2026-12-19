@@ -2,21 +2,12 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "miku_plushie:miku_plush"
-    },
-    {
-      "item": "minecraft:gray_wool"
-    },
-    {
-      "item": "minecraft:red_wool"
-    },
-    {
-      "item": "minecraft:moss_block"
-    }
+    "miku_plushie:miku_plush",
+    "minecraft:gray_wool",
+    "minecraft:red_wool",
+    "minecraft:moss_block"
   ],
   "result": {
-    "count": 1,
     "id": "miku_plushie:miku_plush_br_rs"
   }
 }

@@ -2,22 +2,15 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "1": {
-      "item": "minecraft:lime_wool"
-    },
-    "2": {
-      "item": "minecraft:white_wool"
-    },
-    "3": {
-      "item": "minecraft:orange_wool"
-    }
+    "1": "minecraft:lime_wool",
+    "2": "minecraft:white_wool",
+    "3": "minecraft:orange_wool"
   },
   "pattern": [
     "121",
     " 3 "
   ],
   "result": {
-    "count": 1,
     "id": "miku_plushie:gumi_plush"
   }
 }
