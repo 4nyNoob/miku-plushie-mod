@@ -52,8 +52,8 @@ public class ModUtil {
 
     for (SoundEvent soundEvent : ModSounds.MIKU_PLUSHIES_SOUND_EVENTS) {
       //GET SOUND EVENT
-      String soundEventId = soundEvent.location().getPath().split(":")[1];
-      if (soundEventId.contains(firstName) && soundEventId.contains("_" + action)) {
+      String soundName = soundEvent.location().getPath();
+      if (soundName.contains(firstName) && soundName.contains("_" + action)) {
         return soundEvent;
       }
     }
